@@ -1,0 +1,15 @@
+class Solution:
+    def minimumSteps(self, s: str) -> int:
+        # Time: O(n)
+        # Space: O(1)
+
+        min_zero_left = 0
+        count_one = 0
+
+        for n in s:
+            if n == '0':
+                min_zero_left += count_one
+            else:
+                count_one += 1
+        
+        return min_zero_left   
